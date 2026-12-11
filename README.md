@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I build small apps, software tools, and AI agents 🚀
 
-<!--
-**pm553242-collab/pm553242-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like turning ideas into useful things — small apps, practical software, and AI agents that help with real work. I also create cinematic AI films and long-form stories.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Apps, tools & agents
+- Small, focused apps and software tools
+- AI agents and automation for everyday workflows
+- Experiments that start small, get tested, and improve step by step
+
+### 🎬 Cinematic AI stories
+- **Mythora Universe** — WHERE LEGENDS COME ALIVE. Realistic cinematic mythology for a worldwide English-speaking audience.
+- **The Sleeper's Odyssey** — calm, dark, slow sleep-history stories. *Mary Celeste — The Empty Ship* is live on YouTube.
+
+## How I work
+
+- Start with one small, concrete step
+- Story and usefulness first, spectacle later
+- Check the details before calling anything final
+- Free tools only
+
+## Focus areas
+
+`Small Apps` · `Software Tools` · `AI Agents` · `Automation` · `AI Filmmaking` · `Cinematic Storytelling`
+
+---
+
+> Build small. Test it. Make it useful.
